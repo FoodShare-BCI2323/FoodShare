@@ -62,7 +62,11 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Register | FoodShare</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
 </head>
+
+
 <body class="bg-light">
 <div class="container">
   <div class="row justify-content-center">
@@ -74,8 +78,12 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
           <!--error message-->
           <?php foreach ($errors as $e) { echo '<div class="alert alert-danger">' . htmlspecialchars($e) . '</div>'; } ?>
           
+          <!--JS empty error box-->
+          <div id="jsErrors" class="alert alert-danger d-none"></div>
 
-          <form method="post" action="register.php" id="registerForm">
+
+          <!--<form method="post" action="register.php" id="registerForm">-->
+            <form id="registerForm" method="post" action="register.php">
             <div class="mb-3">
               <label for="username" class="form-label">Username</label>
               <input type="text" class="form-control" id="username" name="username"
@@ -90,7 +98,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
             <div class="mb-3">
               <label for="district" class="form-label">District</label>
-              <select class="form-select" id="disctrict" name="district">
+              <select class="form-select" id="district" name="district">
                 <option value="">Choose your district</option>
                 <option value="Pekan">Pekan</option>
                 <option value="Kuantan">Kuantan</option>
@@ -119,5 +127,10 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     </div>
   </div>
 </div>
+
+<!--JS LINK-->
+    <script src="../js/register.js"></script>
+
+    
 </body>
 </html>
