@@ -53,8 +53,11 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
           <!--error message-->
           <?php foreach ($errors as $e) { echo '<div class="alert alert-danger">' . htmlspecialchars($e) . '</div>'; } ?>
           
+          <!--JS error-->
+          <div id="jsErrors" class="alert alert-danger d-none"></div>
 
-          <form method="post" action="login.php" id="loginForm">
+          <!--<form method="post" action="login.php" id="loginForm">-->
+          <form id="loginForm" method="post" action="login.php">
             <div class="mb-3">
               <label for="login" class="form-label">Username or Email</label>
               <input type="text" class="form-control" id="login" name="login"
@@ -80,5 +83,8 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     </div>
   </div>
 </div>
+
+      <script src="../js/login.js"></script>
+      
 </body>
 </html>
