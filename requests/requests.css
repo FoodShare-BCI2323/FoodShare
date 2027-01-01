@@ -1,0 +1,12 @@
+﻿.request-form { max-width: 760px; }
+.table td, .table th { vertical-align: middle; }
+@media (max-width: 575.98px) {
+    main.container { padding-top: 1rem !important; }
+    .navbar .container { gap: .5rem; }
+}
+
+
+
+
+.pickup-map { width: 100%; height: clamp(280px, 45vh, 430px); border-radius: .375rem; background: #e9ecef; }
+
