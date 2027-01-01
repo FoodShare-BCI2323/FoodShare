@@ -76,7 +76,6 @@ request_render_start($title);
     <h1 class="h3 mb-0"><?= request_h($title) ?></h1>
     <div class="d-flex gap-2">
         <?php if ($interface === 'recipient' || $isAdmin): ?><a class="btn btn-success" href="create.php">Request food</a><?php endif; ?>
-        <?php if ($interface === 'donor'): ?><a class="btn btn-success" href="../listings/create.php">+ Add Food</a><?php endif; ?>
         <?php if ($isAdmin): ?><a class="btn btn-outline-success" href="index.php<?= $incoming ? '' : '?incoming=1' ?>"><?= $incoming ? 'My requests' : 'Incoming requests' ?></a><?php endif; ?>
     </div>
 </div>
