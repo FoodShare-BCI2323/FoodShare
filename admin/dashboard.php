@@ -36,6 +36,8 @@ $cards = [
 <div class="container mt-4">
   <h2 class="mb-4">Admin Dashboard</h2>
 
+  <a href="users.php" class="btn btn-success mb-4">Manage users</a>
+
   <div class="row g-3 mb-4">
     <?php foreach ($cards as $card): ?>
       <div class="col-6 col-md-4">
